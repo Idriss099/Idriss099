@@ -1,7 +1,8 @@
 
+
 # Hi, I'm Mohamed Idris 👋
 
-### PhD Student | Automation Engineer | Industrial AI & Digital Twins
+### Automation Engineer | PhD Student | Industrial AI & Digital Twins
 
 I'm an Automation Engineer and PhD student from Algeria,
 interested in intelligent industrial systems and the
@@ -9,41 +10,65 @@ integration of Artificial Intelligence with automation.
 
 My interests focus on developing practical solutions
 for industrial monitoring, intelligent control,
-and predictive maintenance.
+predictive maintenance, and energy systems.
 
 ## 🔬 Research Interests
 
 - Intelligent Industrial Automation
 - Digital Twin Technology
 - Predictive Maintenance
-- Machine Learning for Industrial Systems
+- Machine Learning for Industrial Applications
 - Industrial IoT and Cyber-Physical Systems
 - PLC, SCADA and HMI
 - AI Applications in Energy Systems
 
+## 🚀 Projects
 
-## 🚀 Featured Projects
+### Industrial Automation & Control
 
-### 1. Advanced Digital Twin Predictive Maintenance
+**1. Two-Axis Pick & Place Automation**
 
-Integrated industrial monitoring system combining PLC,
-ESP32, Machine Learning and Digital Twin technologies.
+PLC-based automation using SCL and Factory I/O.
 
-[View Project](https://github.com/Idriss099/Advanced-Digital-Twin-Predictive-Maintenance-System)
+[View Repository](https://github.com/Idriss099/two-axis-pick-place-scl)
 
-### 2. Two-Axis Pick & Place Automation
+### Digital Twin & Predictive Maintenance
 
-PLC-based automation using Siemens S7-1200,
-SCL and Factory I/O.
+**2. Advanced Digital Twin Predictive Maintenance**
 
-[View Project](https://github.com/Idriss099/two-axis-pick-place-scl)
+Integrated prototype combining industrial monitoring,
+PLC communication, ESP32, Machine Learning,
+and a Digital Twin dashboard.
 
-### 3. Industrial ERP Maintenance System
+[View Repository](https://github.com/Idriss099/Advanced-Digital-Twin-Predictive-Maintenance-System)
 
-Python application for industrial maintenance
+**3. Digital Twin Predictive Maintenance**
+
+Industrial machine monitoring and predictive
+maintenance experiments.
+
+[View Repository](https://github.com/Idriss099/digital-twin-predictive-maintenance)
+
+**4. Smart Factory Digital Twin**
+
+Industrial automation and digital twin simulation.
+
+[View Repository](https://github.com/Idriss099/Smart-Factory-Digital-Twin-Predictive-Maintenance-System)
+
+### Industrial Software & Data
+
+**5. Industrial ERP Maintenance System**
+
+Python-based application for industrial maintenance
 and inventory management.
 
-[View Project](https://github.com/Idriss099/industrial-erp-maintenance-system)
+[View Repository](https://github.com/Idriss099/industrial-erp-maintenance-system)
+
+**6. Excel Data Quality Analysis**
+
+Python-based data quality analysis and reporting.
+
+[Repository coming soon]
 
 ## 🛠️ Technical Skills
 
@@ -59,19 +84,19 @@ and inventory management.
 
 **Hardware & Communication**
 - ESP32
-- Sensors and Actuators
+- Industrial Sensors
 - Modbus / Profinet / Ethernet
 
 ## 🎓 Education
 
-**Master's Degree in Automatic and Industrial Computing**
+**Master's Degree in Automatic Control and Industrial Computing**
 
 University of Blida 1, Algeria
 
 ## 📫 Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/bencheikh-mohamed-idris/)
-- [ORCID](https://orcid.org/0009-0001-8906-9850)
-- [GitHub](https://github.com/Idriss099)
+- GitHub: https://github.com/Idriss099
+- LinkedIn: [Add your actual LinkedIn URL]
+- ORCID: [Add your actual ORCID URL]
 
 
