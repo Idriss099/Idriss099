@@ -59,5 +59,5 @@ University of Blida 1, Algeria
 
 ## 📫 Connect with Me
 
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: in/bencheikh-mohamed-idris
 - ORCID: [Your ORCID URL]
