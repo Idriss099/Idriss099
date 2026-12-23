@@ -1,63 +1,77 @@
 
 # Hi, I'm Mohamed Idris 👋
 
-### Automation Engineer | PhD Student | Industrial AI & Digital Twins
+### PhD Student | Automation Engineer | Industrial AI & Digital Twins
 
-I'm an Automation Engineer and PhD student interested in
-intelligent industrial systems and the integration of
-Artificial Intelligence with industrial automation.
+I'm an Automation Engineer and PhD student from Algeria,
+interested in intelligent industrial systems and the
+integration of Artificial Intelligence with automation.
 
-My goal is to develop practical and research-oriented
-solutions for industrial monitoring, control, and
-predictive maintenance.
+My interests focus on developing practical solutions
+for industrial monitoring, intelligent control,
+and predictive maintenance.
 
 ## 🔬 Research Interests
 
-- Industrial Automation
+- Intelligent Industrial Automation
 - Digital Twin Technology
 - Predictive Maintenance
-- Machine Learning for Industrial Applications
-- PLC, SCADA and HMI
+- Machine Learning for Industrial Systems
 - Industrial IoT and Cyber-Physical Systems
-- Energy Transition
+- PLC, SCADA and HMI
+- AI Applications in Energy Systems
 
 ## 🚀 Featured Projects
 
-### 1. Advanced Digital Twin Predictive Maintenance
-An integrated prototype combining industrial monitoring,
-PLC communication, ESP32, machine learning and a
-digital twin dashboard.
+**1. Advanced Digital Twin Predictive Maintenance**
 
-### 2. Two-Axis Pick & Place Automation
-PLC-based automation project using SCL and Factory I/O.
+An integrated prototype combining PLC communication,
+ESP32-based monitoring, machine learning and a
+real-time digital twin dashboard.
 
-### 3. Industrial ERP Maintenance System
-A Python-based application for industrial maintenance
-and inventory management.
+[View Project](https://github.com/Idriss099/Advanced-Digital-Twin-Predictive-Maintenance-System)
 
-## 🛠️ Technologies
+**2. Two-Axis Pick & Place Automation**
+
+PLC-based automation using Siemens S7-1200,
+SCL programming, TIA Portal and Factory I/O.
+
+[View Project](https://github.com/Idriss099/two-axis-pick-place-scl)
+
+**3. Industrial ERP Maintenance System**
+
+A Python-based desktop application for industrial
+maintenance and inventory management.
+
+[View Project](https://github.com/Idriss099/industrial-erp-maintenance-system)
+
+## 🛠️ Technical Skills
 
 **Industrial Automation**
-- Siemens PLC / TIA Portal
+- Siemens PLC and TIA Portal
 - Factory I/O
-- HMI / SCADA
+- HMI and SCADA
 
-**Programming & Data**
+**Programming and Data Analysis**
 - Python
 - C / C++
-- NumPy / Pandas / Scikit-learn
+- NumPy and Pandas
+- Scikit-learn
 
-**Hardware & Communication**
+**Hardware and Communication**
 - ESP32
-- Industrial Sensors
-- Modbus / Profinet / Ethernet
+- Sensors and Actuators
+- Industrial Communication Protocols
 
 ## 🎓 Education
 
-Master's Degree in Automatic and Industrial Computing
+Master's Degree in Automatic Control and Industrial Computing
+
 University of Blida 1, Algeria
 
 ## 📫 Connect with Me
 
-- LinkedIn: in/bencheikh-mohamed-idris
-- ORCID: (https://orcid.org/my-orcid?orcid=0009-0001-8906-9850)
+- [LinkedIn](https://www.linkedin.com/in/bencheikh-mohamed-idris/)
+- [ORCID](https://orcid.org/0009-0001-8906-9850)
+- [GitHub](https://github.com/Idriss099)
+
