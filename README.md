@@ -21,51 +21,50 @@ and predictive maintenance.
 - PLC, SCADA and HMI
 - AI Applications in Energy Systems
 
+
 ## 🚀 Featured Projects
 
-**1. Advanced Digital Twin Predictive Maintenance**
+### 1. Advanced Digital Twin Predictive Maintenance
 
-An integrated prototype combining PLC communication,
-ESP32-based monitoring, machine learning and a
-real-time digital twin dashboard.
+Integrated industrial monitoring system combining PLC,
+ESP32, Machine Learning and Digital Twin technologies.
 
 [View Project](https://github.com/Idriss099/Advanced-Digital-Twin-Predictive-Maintenance-System)
 
-**2. Two-Axis Pick & Place Automation**
+### 2. Two-Axis Pick & Place Automation
 
 PLC-based automation using Siemens S7-1200,
-SCL programming, TIA Portal and Factory I/O.
+SCL and Factory I/O.
 
 [View Project](https://github.com/Idriss099/two-axis-pick-place-scl)
 
-**3. Industrial ERP Maintenance System**
+### 3. Industrial ERP Maintenance System
 
-A Python-based desktop application for industrial
-maintenance and inventory management.
+Python application for industrial maintenance
+and inventory management.
 
 [View Project](https://github.com/Idriss099/industrial-erp-maintenance-system)
 
 ## 🛠️ Technical Skills
 
 **Industrial Automation**
-- Siemens PLC and TIA Portal
+- Siemens PLC / TIA Portal
 - Factory I/O
-- HMI and SCADA
+- HMI / SCADA
 
-**Programming and Data Analysis**
+**Programming & Data Analysis**
 - Python
 - C / C++
-- NumPy and Pandas
-- Scikit-learn
+- NumPy / Pandas / Scikit-learn
 
-**Hardware and Communication**
+**Hardware & Communication**
 - ESP32
 - Sensors and Actuators
-- Industrial Communication Protocols
+- Modbus / Profinet / Ethernet
 
 ## 🎓 Education
 
-Master's Degree in Automatic Control and Industrial Computing
+**Master's Degree in Automatic and Industrial Computing**
 
 University of Blida 1, Algeria
 
@@ -74,4 +73,5 @@ University of Blida 1, Algeria
 - [LinkedIn](https://www.linkedin.com/in/bencheikh-mohamed-idris/)
 - [ORCID](https://orcid.org/0009-0001-8906-9850)
 - [GitHub](https://github.com/Idriss099)
+
 
