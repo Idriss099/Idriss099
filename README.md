@@ -1,16 +1,63 @@
-## Hi there 👋
 
-<!--
-**Idriss099/Idriss099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mohamed Idris 👋
 
-Here are some ideas to get you started:
+### Automation Engineer | PhD Student | Industrial AI & Digital Twins
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Automation Engineer and PhD student interested in
+intelligent industrial systems and the integration of
+Artificial Intelligence with industrial automation.
+
+My goal is to develop practical and research-oriented
+solutions for industrial monitoring, control, and
+predictive maintenance.
+
+## 🔬 Research Interests
+
+- Industrial Automation
+- Digital Twin Technology
+- Predictive Maintenance
+- Machine Learning for Industrial Applications
+- PLC, SCADA and HMI
+- Industrial IoT and Cyber-Physical Systems
+- Energy Transition
+
+## 🚀 Featured Projects
+
+### 1. Advanced Digital Twin Predictive Maintenance
+An integrated prototype combining industrial monitoring,
+PLC communication, ESP32, machine learning and a
+digital twin dashboard.
+
+### 2. Two-Axis Pick & Place Automation
+PLC-based automation project using SCL and Factory I/O.
+
+### 3. Industrial ERP Maintenance System
+A Python-based application for industrial maintenance
+and inventory management.
+
+## 🛠️ Technologies
+
+**Industrial Automation**
+- Siemens PLC / TIA Portal
+- Factory I/O
+- HMI / SCADA
+
+**Programming & Data**
+- Python
+- C / C++
+- NumPy / Pandas / Scikit-learn
+
+**Hardware & Communication**
+- ESP32
+- Industrial Sensors
+- Modbus / Profinet / Ethernet
+
+## 🎓 Education
+
+Master's Degree in Automatic and Industrial Computing
+University of Blida 1, Algeria
+
+## 📫 Connect with Me
+
+- LinkedIn: [Your LinkedIn URL]
+- ORCID: [Your ORCID URL]
