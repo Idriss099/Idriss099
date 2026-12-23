@@ -95,8 +95,8 @@ University of Blida 1, Algeria
 
 ## 📫 Connect with Me
 
-- GitHub: https://github.com/Idriss099
-- LinkedIn: [Add your actual LinkedIn URL]
-- ORCID: [Add your actual ORCID URL]
+- [LinkedIn](https://www.linkedin.com/in/bencheikh-mohamed-idris/)
+- [ORCID](https://orcid.org/0009-0001-8906-9850)
+- [GitHub](https://github.com/Idriss099)
 
 
